@@ -1,0 +1,16 @@
+{
+    "name": "simple-webhook-deployer",
+    "version": "1.0.0",
+    "description": "Minimal GitHub webhook deployer",
+    "main": "app.js",
+    "scripts": {
+        "start": "node app.js"
+    },
+    "dependencies": {
+        "express": "^4.18.2",
+        "dotenv": "^16.0.3"
+    },
+    "engines": {
+        "node": ">=16.0.0"
+    }
+}

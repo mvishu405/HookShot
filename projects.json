@@ -1,0 +1,16 @@
+{
+    "projects": {
+        "my-frontend-app": {
+            "repository": "username/my-frontend-app",
+            "directory": "/var/www/my-frontend-app"
+        },
+        "my-backend-api": {
+            "repository": "username/my-backend-api",
+            "directory": "/var/www/my-backend-api"
+        },
+        "my-docs-site": {
+            "repository": "username/my-docs-site",
+            "directory": "/var/www/docs"
+        }
+    }
+}
